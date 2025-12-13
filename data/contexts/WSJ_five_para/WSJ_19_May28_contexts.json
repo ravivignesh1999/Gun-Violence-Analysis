@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "president Joe Biden seems to have concluded the right response to the moment was to enact what president Joe Biden felt was the audience's rage and indignation.",
+    "source_file": "WSJ_19_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "So president Joe Biden emoted, demanding answers to questions.",
+    "source_file": "WSJ_19_May28.txt"
+  }
+]

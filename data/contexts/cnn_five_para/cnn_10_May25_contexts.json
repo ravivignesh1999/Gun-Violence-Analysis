@@ -1,0 +1,27 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Nineteen children and two adults were on the brink of celebrating the end of the school year at Robb Elementary School when a gunman came in and opened fire, stealing Nineteen children and two adults lives and devastating a nation.",
+    "source_file": "cnn_10_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Nineteen children and two adults were on the brink of celebrating the end of the school year at Robb Elementary School when a gunman came in and opened fire, stealing Nineteen children and two adults lives and devastating a nation.",
+    "source_file": "cnn_10_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "For hours, families waited in agony to learn whether familieseen children and two adults had survived Tuesday's attack in Uvalde, Texas.",
+    "source_file": "cnn_10_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "LIVE UPDATES: Tuesday's attack in Uvalde, Texas\n\nRelatives embarked on the grim task of providing DNA swabs to help investigators determine whether Relatives family member was among Nineteen children and two adults.",
+    "source_file": "cnn_10_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Here's what relatives want everyone to remember about Nineteen children and two adultslost:",
+    "source_file": "cnn_10_May25.txt"
+  }
+]

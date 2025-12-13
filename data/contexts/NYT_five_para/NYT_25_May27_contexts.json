@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Three days ago, I would have been talking about the murder of 10 people in a Buffalo grocery store.",
+    "source_file": "NYT_25_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Today, I am talking about the 19 dead students and two teachers in Uvalde, Texas -- one of the deadliest school shootings in U.S. history.",
+    "source_file": "NYT_25_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "arming is the kind of unserious proposal that young children offer for solving world hunger.",
+    "source_file": "NYT_25_May27.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Trained police officers in Uvalde, Texas were no match because the shooter had comparable weaponry.",
+    "source_file": "NYT_25_May27.txt"
+  }
+]

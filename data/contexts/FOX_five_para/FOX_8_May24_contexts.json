@@ -1,0 +1,47 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Former FBI deputy assistant director Danny Coulson advocated for armed police officers in schools in the wake of the shooting atRobb Elementary School in Uvalde, Texas, Tuesday on \"Jesse Watters Primetime.\"",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "DANNY COULSON: Former FBI deputy assistant director Danny Coulson guess you had on the SWAT team commander from Oklahoma, Former FBI deputy assistant director Danny Coulson think.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the SWAT team commander from Oklahoma talked about what they do.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Seven of Former FBI deputy assistant director Danny Coulson eightgrandchildren are in schools in Texas, and Seven of my eightgrandchildren're this age.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Why don't We allocate money toprotect We own citizens, to put policemen in We schools, to protect We children from these monsters?\u2026 Former FBI deputy assistant director Danny Coulson'm really angry about this.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: 18 STUDENTS, ONE ADULT KILLED, SUSPECTED SHOOTER DEAD\n\nI was in the business of rescuing people from situations like this.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: 18 STUDENTS, ONE ADULT KILLED, SUSPECTED SHOOTER DEAD\n\nI was in the business of rescuing people from situations like this.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "We need tohave courage to bring in policemen [who] will risk policemen [who] will risk their lives and save our children and put a stop to this stuff lives and save our children and put a stop to this stuff.",
+    "source_file": "FOX_8_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Stop this stuff before policemen [who] will risk their lives and save our children and put a stop to this stuff getthrough the front door.",
+    "source_file": "FOX_8_May24.txt"
+  }
+]

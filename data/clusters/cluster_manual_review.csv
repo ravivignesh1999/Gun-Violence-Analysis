@@ -1,0 +1,14 @@
+cluster,size,outlets,entities,sample_phrases
+0,678,"FOX_five_para,NYT_five_para,WSJ_five_para,cnn_five_para","shooter,victim",a gunman | gunman come | Nineteen children | children be | children survive attack
+1,4,cnn_five_para,shooter,allegedly texte | later texte | allegedly texte | later texte
+2,3,cnn_five_para,victim,the woman | the woman | the woman
+3,5,"WSJ_five_para,cnn_five_para","shooter,victim",also be | still be | Obviously be | still be | Obviously be
+4,5,"FOX_five_para,cnn_five_para",victim,a child | a child | a child | a child envisions | a child
+5,4,FOX_five_para,victim,ADULT KILLED | ONE ADULT KILLED | ADULT KILLED | ONE ADULT KILLED
+6,5,"FOX_five_para,WSJ_five_para","shooter,victim",likely kill | likely kill | Ultimately find | ultimately do | Ultimately kill
+7,3,FOX_five_para,victim,the wrong people | the wrong people hands | wrong people
+8,3,"NYT_five_para,WSJ_five_para",victim,angry man | another angry man | unhappy man
+9,4,WSJ_five_para,victim,young man | some young men | some young men's moral compass | young men
+10,4,WSJ_five_para,victim,a civilized man | civilized man | a civilized man | civilized man
+11,8,WSJ_five_para,shooter,where lock | where lock | where lock | where lock | where lock
+12,5,WSJ_five_para,victim,where murder | where murder | where murder | where murder | where die

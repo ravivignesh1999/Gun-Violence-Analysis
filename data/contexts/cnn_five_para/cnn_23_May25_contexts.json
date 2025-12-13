@@ -1,0 +1,52 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Just before killing 19 children and two teachers in a Texas elementary school Tuesday, the 18-year-old gunman allegedly texted a girl who lives in Germany about the 18-year-old gunman intentions.",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Just before killing 19 children and two teachers in a Texas elementary school Tuesday, the 18-year-old gunman allegedly texted a girl who lives in Germany about the 18-year-old gunman intentions.",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "According to screenshots reviewed by CNN and an interview with a girl who lives in Germanynman complained about the 18-year-old gunman grandmother being \"on the phone with AT&T abojt (sic) the 18-year-old gunman phone.\"",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "According to screenshots reviewed by CNN and an interview with a girl who lives in Germanynman complained about the 18-year-old gunman grandmother being \"on the phone with AT&T abojt (sic) the 18-year-old gunman phone.\"",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "\"being's annoying,\" the 18-year-old gunman texted.",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"being's annoying,\" the 18-year-old gunman texted.",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Six minutes later, the 18-year-old gunman texted: \"the 18-year-old gunman just shot his grandmotherr-old gunman grandma in his grandmother head.\"",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Six minutes later, the 18-year-old gunman texted: \"the 18-year-old gunman just shot his grandmotherr-old gunman grandma in his grandmother head.\"",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Seconds after that, the 18-year-old gunman said, \"the 18-year-old gunmanma go shoot up a(n) elementary school rn (right now).\"",
+    "source_file": "cnn_23_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Seconds after that, the 18-year-old gunman said, \"the 18-year-old gunmanma go shoot up a(n) elementary school rn (right now).\"",
+    "source_file": "cnn_23_May25.txt"
+  }
+]

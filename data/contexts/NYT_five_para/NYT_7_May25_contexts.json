@@ -1,0 +1,32 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Based on the justices' questions when the case was argued in November, the justices' are likely to strike down a New York law that requires people seeking a license to carry a handgun in public to show a ''proper cause.''",
+    "source_file": "NYT_7_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "a major decision on what states may do to limit carrying guns in public will be the Supreme Court first significant statement on the scope of Second Amendment rights outside the home.",
+    "source_file": "NYT_7_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "In 2008, in ruling that Second Amendment protects an individual right untied to militia service, the Supreme Court said only that law-abiding citizens have a constitutional right to keep guns in law-abiding citizens homes for self-defense.",
+    "source_file": "NYT_7_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "California, Hawaii, Maryland, Massachusetts, New Jersey and Rhode Island have laws similar to a New York law that requires people seeking a license to carry a handgun in public to show a ''proper cause.",
+    "source_file": "NYT_7_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "At argued, several justices said a New York law that requires people seeking a license to carry a handgun in public to show a ''proper cause imposes an intolerable burden on the rights guaranteed by Second Amendment.",
+    "source_file": "NYT_7_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''So why do you have to show in the case, convince somebody, that you're entitled to exercise your Second Amendment right?''",
+    "source_file": "NYT_7_May25.txt"
+  }
+]

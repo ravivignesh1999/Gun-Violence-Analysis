@@ -1,0 +1,32 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Rojelio Torres was among the 19 children killed this week at Robb Elementary School in the deadliest school shooting in a decade.",
+    "source_file": "WSJ_4_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Rojelio Torres aunt, Eoudulia Orta, said from their pink family home that His aunt, Eoudulia Orta, knew as the hours went by on Tuesday His aunt, Eoudulia Orta, would have to explain to Rojelio Torres siblings and cousins -- two of whom attended Robb Elementary School -- what had happened.",
+    "source_file": "WSJ_4_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Rojelio Torres was the second-born in the family of four children, and Rojelio Torres youngest sibling still doesn't seem to understand that Rojelio Torres is gone, His aunt, Eoudulia Orta, said.",
+    "source_file": "WSJ_4_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "When a gunman the deadliest school shooting in a decade fire Tuesday in a classroom using a semiautomatic weapon, killing 19 children and two teachers, a gunman sent tragedy ricocheting through this normally sleepy town an hour from the Mexican border.",
+    "source_file": "WSJ_4_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "When a gunman the deadliest school shooting in a decade fire Tuesday in a classroom using a semiautomatic weapon, killing 19 children and two teachers, a gunman sent tragedy ricocheting through this normally sleepy town an hour from the Mexican border.",
+    "source_file": "WSJ_4_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Many sets of siblings and cousins attended Robb Elementary School.",
+    "source_file": "WSJ_4_May26.txt"
+  }
+]

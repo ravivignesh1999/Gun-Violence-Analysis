@@ -1,0 +1,17 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "While the Supreme Court has been working behind closed doors on the Supreme Court first major Second Amendment opinion in more than a decade, three mass shootings have broken the country, including Tuesday's massacre of 19 schoolchildren in Texas.",
+    "source_file": "cnn_24_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"As a formal matter, its first major Second Amendment opinion in more than a decadelaw in New York that is more than a century oldoesn't call into question gun laws restricting types of weapons or sensitive places where individuals can carry guns,\" said Jacob Charles, executive director of the Center for Firearms Law at Duke University School of Law.",
+    "source_file": "cnn_24_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "penning come as the country mourns another tragedy, victims of gun violence plea for more action, and the political branches seem forever divided on a path forward.",
+    "source_file": "cnn_24_May25.txt"
+  }
+]

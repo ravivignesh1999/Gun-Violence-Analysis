@@ -1,0 +1,42 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "President Biden called for changes to gun laws Tuesday and expressed President Biden heartbreak in President Biden address to the nation following a massshooting at an elementary school in Uvalde, Texas.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"To lose a child is like having a piece of your soul ripped away,\" said President BidenThere's a hollowness in your chest, you feel like you're being sucked into a hollowness in your chest,\nnever able to get out.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "A shooter identified as Salvador Romas a massshooting at an elementary school in Uvalde, Texas fire at an elementary school in Uvalde, Texas Tuesday, killing at least 18 students and oneteacher.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A shooter identified as Salvador Romas a massshooting at an elementary school in Uvalde, Texas fire at an elementary school in Uvalde, Texas Tuesday, killing at least 18 students and oneteacher.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "A shooter identified as Salvador Romas also died.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Two police officers were shot and wounded but were expected to survive, Texas Gov.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "President Biden makes a statement about a massshooting at an elementary school in Uvalde, Texas shortly after President Biden return from South Korea and Japan, at the White House, May 24, 2022.",
+    "source_file": "FOX_9_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "President Biden asked for prayers forthe families and friends of at least 18 students and oneteacher but then turned to call for more restrictive gun laws.",
+    "source_file": "FOX_9_May24.txt"
+  }
+]

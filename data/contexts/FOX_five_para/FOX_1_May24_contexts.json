@@ -1,0 +1,62 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "A mass shooting at a Texas elementary school killed 19 children and two teachers Tuesday and the suspected gunman was killed,Gov.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A mass shooting at a Texas elementary school killed 19 children and two teachers Tuesday and the suspected gunman was killed,Gov.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Greg Abbott identified the suspected gunman as the suspected gunman, authorities said.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott identified the suspected gunman as the suspected gunman, authorities said.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "the suspected gunman had ahandgun and possibly a rifle when the suspected gunman A mass shooting at a Texas elementary school fire at a Texas elementary school, Gov.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the suspected gunman had ahandgun and possibly a rifle when the suspected gunman A mass shooting at a Texas elementary school fire at a Texas elementary school, Gov.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Two police officers were shot and woundedbut were expected to survive, Gov.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Texans across Texas are grieving for 19 children and two teachers Texas elementary school and for Uvalde.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott said in astatement.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "the suspected gunman was likely killed by responding officers, but the investigation was still ongoing, authorities said.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the suspected gunman was likely killed by responding officers, but the investigation was still ongoing, authorities said.",
+    "source_file": "FOX_1_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A law enforcement officer helps people cross the street at Uvalde Memorial Hospital after a shooting was reported earlier in the day at a Texas elementary school on Tuesday.",
+    "source_file": "FOX_1_May24.txt"
+  }
+]

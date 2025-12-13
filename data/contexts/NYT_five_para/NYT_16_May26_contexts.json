@@ -1,0 +1,27 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Kay Ivey purse in one campaign advertisement -- ''a little Smith & Wesson .38,'' Gov.",
+    "source_file": "NYT_16_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "As the nation reels from a massacre at a Texas elementary school in which a gunman killed 19 children and two teachers, a review of Republican and Democratic advertising during the first months of 2022 highlights the giant cultural chasm over guns in the nation.",
+    "source_file": "NYT_16_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "As the nation reels from a massacre at a Texas elementary school in which a gunman killed 19 children and two teachers, a review of Republican and Democratic advertising during the first months of 2022 highlights the giant cultural chasm over guns in the nation.",
+    "source_file": "NYT_16_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "As both parties have navigated both parties respective primary seasons, Republicans have been far more likely to use messaging about guns to galvanize Republicans base in the first months of 2022 than Democrats -- who are largely in agreement on the issue of combating gun violence, but have seen one legislative effort after another collapse.",
+    "source_file": "NYT_16_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Since January, fewer than two dozen television ads from Democratic candidates and Democratic candidates aligned groups mention guns or combating gun violence, according to a review of data through Tuesday from the media tracking firm AdImpact.",
+    "source_file": "NYT_16_May26.txt"
+  }
+]

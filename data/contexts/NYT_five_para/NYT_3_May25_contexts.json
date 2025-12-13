@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "A shaken and emotional President Biden declared that it is ''time to turn this pain into action'' Tuesday night as A shaken and emotional President Biden addressed the nation following the slaughter of 18 elementary school children and a teacher in Texas.",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A shaken and emotional President Biden spoke for just seven minutes, giving voice to the grief and anger and frustration of many Americans, asking: ''Why?",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Why are many Americans willing to live with the slaughter of 18 elementary school children and a teacher in Texas?",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Why do many Americans keep letting the slaughter of 18 elementary school children and a teacher in Texas happen?''",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A shaken and emotional President Biden took direct aim at gun manufacturers and gun manufacturers representatives in Washington, urging politicians to stand up to the power gun manufacturers and their representatives in Washington wield.",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''gun manufacturers have spent two decades aggressively marketing assault weapons, which make gun manufacturers the most and largest profit,'' A shaken and emotional President Biden said.",
+    "source_file": "NYT_3_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''For God's sake, we have to have the courage to stand up to gun manufacturers.''",
+    "source_file": "NYT_3_May25.txt"
+  }
+]

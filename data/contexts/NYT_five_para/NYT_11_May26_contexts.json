@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Hours after the worst school shooting in a decade took place in his home state, his acknowledged that there were ''way too many of these horrific mass murders'' and suggested a possible solution: putting armed law enforcement on campuses.",
+    "source_file": "NYT_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A spokeswoman for his did not respond when asked if his still planned to attend its convention in Houston.",
+    "source_file": "NYT_11_May26.txt"
+  }
+]

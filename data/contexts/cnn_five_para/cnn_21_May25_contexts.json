@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott during a press conference Wednesday in the wake of a mass school shooting that left 19 children and two adults dead, Democrat Beto O'Rourke was shouted down for making a mass school shooting that left 19 children and two adults dead political.",
+    "source_file": "cnn_21_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott at a moment when Democrat Beto O'Rourke knew the eyes of Texas and the nation would be on Democrat Beto O'Rourke.",
+    "source_file": "cnn_21_May25.txt"
+  }
+]

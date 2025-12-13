@@ -1,0 +1,42 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "An 18-year-old gunman on Tuesday fatally shot 18 children and an adult at a Texas elementary school before An 18-year-old gunman was killed by law enforcement officers, officials said.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "An 18-year-old gunman on Tuesday fatally shot 18 children and an adult at a Texas elementary school before An 18-year-old gunman was killed by law enforcement officers, officials said.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "An 18-year-old gunman also shot An 18-year-old gunman grandmother before going to a Texas elementary school, three law enforcement sources told CNN.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "An 18-year-old gunman also shot An 18-year-old gunman grandmother before going to a Texas elementary school, three law enforcement sources told CNN.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "An 18-year-old gunman is believed to have acted alone, Uvalde Police Chief Pete Arredondo said.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "An 18-year-old gunman is believed to have acted alone, Uvalde Police Chief Pete Arredondo said.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "shot was the deadliest at an elementary school since the Sandy Hook massacre in Connecticut in 2012 that left 26 people dead, including 20 children between 6 and 7 years old.",
+    "source_file": "cnn_5_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Here are the latest developments in Tuesday",
+    "source_file": "cnn_5_May24.txt"
+  }
+]

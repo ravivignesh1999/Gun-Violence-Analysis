@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "As the news of a mass shooting at an elementary school in Uvalde, Texas, on Tuesday continues to travel far and wide, faithleaders across the nation are sharing faithleaders across the nation reactions, prayers, words and insights with Fox News Digital.",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "A suspected lone gunman a mass shooting at an elementary school in Uvalde, Texas, on Tuesday the lives of at least 19 children and two teachers; A suspected lone gunman has been killed, Texas Gov.",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A suspected lone gunman a mass shooting at an elementary school in Uvalde, Texas, on Tuesday the lives of at least 19 children and two teachers; A suspected lone gunman has been killed, Texas Gov.",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Texans across Texas are grieving for at least 19 children and two teachersn elementary school in Uvalde, Texas, on Tuesday and for the community of Uvalde,\" Texas Gov.",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "GregAbbott said ina statement.",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "GregAbbott mourn a mass shooting at an elementary school in Uvalde, Texas, on Tuesday \u2026 Cecilia and I urge all Texans to come together to show all Texans unwavering support to allwho are suffering.\"",
+    "source_file": "Fox_12.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Texass shooting at an elementary school in Uvalde, Texas, on Tuesday: LIVE UPDATES\n\na mass shooting at an elementary school in Uvalde, Texas, on Tuesday was the deadliest shooting at an elementary school since Sandy Hook in Newtown, Connecticut, in 2012.",
+    "source_file": "Fox_12.txt"
+  }
+]

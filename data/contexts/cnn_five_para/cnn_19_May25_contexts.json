@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott and other officials tried to provide updates on Tuesday's deadly shooting at an elementary school in Texas.",
+    "source_file": "cnn_19_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Dan Patrick is heard telling Texas Democratic gubernatorial nominee Beto O'Rourke, \"Texas Democratic gubernatorial nominee Beto O'Rourke're out of line and an embarrassment.\"",
+    "source_file": "cnn_19_May25.txt"
+  }
+]

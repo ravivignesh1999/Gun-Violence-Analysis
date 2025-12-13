@@ -1,0 +1,57 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Local residents voiced anger Thursday about the time it took to end the mass shooting at an elementary school here, as police laid out a fresh timeline that showed the gunman entered an elementary school here unobstructed after lingering outside for 12 minutes firing shots.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Local residents voiced anger Thursday about the time it took to end the mass shooting at an elementary school here, as police laid out a fresh timeline that showed the gunman entered an elementary school here unobstructed after lingering outside for 12 minutes firing shots.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Victor Escalon, a regional director for the Texas Department of Public Safety, gave a new timeline of how the gunman walked into an elementary school here, barricaded the gunman in a classroom and killed 19 children and two teachers.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Victor Escalon, a regional director for the Texas Department of Public Safety, gave a new timeline of how the gunman walked into an elementary school here, barricaded the gunman in a classroom and killed 19 children and two teachers.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Victor Escalon, a regional director for the Texas Department of Public Safety, said Victor Escalon, a regional director for the Texas Department of Public Safety, couldn't say why no one stopped the gunman from entering an elementary school here during the time it took to end the mass shooting at an elementary school here.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Victor Escalon, a regional director for the Texas Department of Public Safety, said Victor Escalon, a regional director for the Texas Department of Public Safety, couldn't say why no one stopped the gunman from entering an elementary school here during the time it took to end the mass shooting at an elementary school here.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Most of the shots the gunman fired came during the first several minutes after the gunman entered an elementary school here, Victor Escalon, a regional director for the Texas Department of Public Safety, said.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Most of the shots the gunman fired came during the first several minutes after the gunman entered an elementary school here, Victor Escalon, a regional director for the Texas Department of Public Safety, said.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "People who arrived at an elementary school here while the gunman locked the gunman in a classroom, or who saw videos of police waiting outside, were furious.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "People who arrived at an elementary school here while the gunman locked the gunman in a classroom, or who saw videos of police waiting outside, were furious.",
+    "source_file": "WSJ_10_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"The police were doing nothing,\" said Angeli Rose Gomez, who after learning about the mass shooting at an elementary school here drove 40 miles to an elementary school heret the shooting drove 40 miles to Robb Elementary, where her children are in second and third grade children are in second and third grade.",
+    "source_file": "WSJ_10_May27.txt"
+  }
+]

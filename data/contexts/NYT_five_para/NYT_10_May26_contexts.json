@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Just shy of a decade after the Senate's failure to respond to the massacre at Sandy Hook Elementary School, Democrats are again trying to transform outrage over the gun deaths of children into action by Congress to curb gun violence in America.",
+    "source_file": "NYT_10_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "But with the Republican position more intractable than ever, calls for negotiations to find some response to the gun deaths of childrenh hope that Congress would produce anything meaningful.",
+    "source_file": "NYT_10_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Polls show that at least expanding background checks on gun purchasers has support from as many as 90 percent of Americans, including many G.O.P.",
+    "source_file": "NYT_10_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Republicans stance reflects the potency of the issue of gun rights for the Republican base voters, whose zeal for the 2nd Amendment means that any G.O.P.",
+    "source_file": "NYT_10_May26.txt"
+  }
+]

@@ -3,7 +3,7 @@ __pycache__/
 *.pyo
 
 .env
-.venv
+.venv/
 .env.local
 
 
@@ -11,14 +11,12 @@ __pycache__/
 .DS_Store
 .vscode/
 
+# Model/cache artifacts
+cache/
+huggingface/
+*.safetensors
+*.bin
+Homework 5.pdf
 
-data/**
-!data/
-!data/raw/
-!data/contexts/
-!data/descriptions/
-!data/clusters/
-!data/analysis/
-
-!data/**/.gitkeep
-
+# Logs and misc
+*.log

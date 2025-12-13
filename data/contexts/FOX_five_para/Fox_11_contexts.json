@@ -1,0 +1,17 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Former Trump counselor Kellyanne Conway discussed Vice President Kamala Harris addressing America after the tragedy at RobbElementary School in Uvalde, Texas, and how President Biden should respond Tuesday on \"Jesse Watters Primetime.\"",
+    "source_file": "Fox_11.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Nothing can ever bringyour children back.",
+    "source_file": "Fox_11.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "But the other thing that Trump said that Former Trump counselor Kellyanne Conway think is important is the resolveof what the federal government can do and cannot do.",
+    "source_file": "Fox_11.txt"
+  }
+]

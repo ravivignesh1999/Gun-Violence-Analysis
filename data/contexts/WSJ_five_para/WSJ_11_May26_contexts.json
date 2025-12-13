@@ -1,0 +1,97 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "A Texas Department of Public Safety spokesman, Lieutenant Chris Olivarez, described the gunman as \"just a complete evil person.\"",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A Texas Department of Public Safety spokesman, Lieutenant Chris Olivarez, described the gunman as \"just a complete evil person.\"",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Was the gunman evil?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Was the gunman evil?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Or was the gunman an unhappy young man who stuttered, had a lisp, was bullied and mocked by the other students and came from a dysfunctional home with a mother who used drugs?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Or was the gunman an unhappy young man who stuttered, had a lisp, was bullied and mocked by the other students and came from a dysfunctional home with a mother who used drugs?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Why do people do these things?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Because people are unhappy?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Because people are crazy?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Or can it be that people are, in truth .",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Writing in Time magazine about the slaughter of 16 schoolchildren and a teacher in Dunblane, Scotland, 26 years ago, I called the slaughter of 16 schoolchildren and a teacher in Dunblane, Scotland, 26 years ago an evil act; I said that the gunmanton, was evil.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Writing in Time magazine about the slaughter of 16 schoolchildren and a teacher in Dunblane, Scotland, 26 years ago, I called the slaughter of 16 schoolchildren and a teacher in Dunblane, Scotland, 26 years ago an evil act; I said that the gunmanton, was evil.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A medical doctor, a civilized man, wrote to I saying that I was stupid to use such a medieval word as evil.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Clearly, said A medical doctor, a civilized man, the gunmanldren was mentally ill.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Clearly, said A medical doctor, a civilized man, the gunmanldren was mentally ill.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "the gunman means \"savior,\" quite a name for a killer of children.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the gunman means \"savior,\" quite a name for a killer of children.",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "But what does it matter whether we say that the gunman was evil?",
+    "source_file": "WSJ_11_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "But what does it matter whether we say that the gunman was evil?",
+    "source_file": "WSJ_11_May26.txt"
+  }
+]

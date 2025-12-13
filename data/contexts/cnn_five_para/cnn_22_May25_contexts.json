@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "It is permanent because presidents lack power, while Capitol Hill is paralyzed by minority rule.",
+    "source_file": "cnn_22_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "And federal courts, though poised to give the power back to the people's representatives on abortion, have routinely struck down state laws to reasonably curb gun access.",
+    "source_file": "cnn_22_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Part of the country thinks the answer is fewer guns, while another part wants to see more guns everywhere to take down deranged gunmen.",
+    "source_file": "cnn_22_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Gun violence targets young children, Black people, Asian Americans, random citizens and politicians from both parties.",
+    "source_file": "cnn_22_May25.txt"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "There were 61 active shooter incidents reported in the U.S. in 2021 \u2013 a nearly 53% increase, or a jump of 21 events, from 2020, theFBI has found.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "There were 52.5% more active shooter incidents between 2020 and 2021, and 33% more from 2019 to 2020, according to an FBIreport released Monday, titled \"Active Shooter Incidents in the U.S. in 2021.\"",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "an FBIreport released Monday, titled \"Active Shooter Incidents in the United States in 2021 was released just over a week after upstate New York man Payton Gendron, 18, allegedly unleashed a racially motivedattack on May 15, when upstate New York man Payton Gendron, 18, opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. upstate New York man Payton Gendron, 18, killed 10 people andwounded three others, officials have said.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "an FBIreport released Monday, titled \"Active Shooter Incidents in the United States in 2021 was released just over a week after upstate New York man Payton Gendron, 18, allegedly unleashed a racially motivedattack on May 15, when upstate New York man Payton Gendron, 18, opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. upstate New York man Payton Gendron, 18, killed 10 people andwounded three others, officials have said.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Eleven of 10 people were Black individuals.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "10 people have been identified as: Roberta A. Drury, 32; Margus D.\nMorrison, 52; Andre Mackneil, 53; Aaron Salter, 55; Geraldine Talley, 62; Celestine Chaney, 65 ; Heyward Patterson, 67; KatherineMassey, 72; Pearl Young, 77; and Ruth Whitfield, 86.\n\na racially motivedattack on May 15, when he opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. massacre is not included in theFBIort released Monday, titled \"Active Shooter Incidents in the United States in 2021.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "10 people have been identified as: Roberta A. Drury, 32; Margus D.\nMorrison, 52; Andre Mackneil, 53; Aaron Salter, 55; Geraldine Talley, 62; Celestine Chaney, 65 ; Heyward Patterson, 67; KatherineMassey, 72; Pearl Young, 77; and Ruth Whitfield, 86.\n\na racially motivedattack on May 15, when he opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. opened fire at a busy Tops Friendly Markets store in Buffalo, N.Y. massacre is not included in theFBIort released Monday, titled \"Active Shooter Incidents in the United States in 2021.",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "The bureaudefined an \"active shooter\" as being \"one or more individuals actively engaged in killing or attempting to kill people in a populatedarea.\"",
+    "source_file": "FOX_2_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The bureaudefined an \"active shooter\" as being \"one or more individuals actively engaged in killing or attempting to kill people in a populatedarea.\"",
+    "source_file": "FOX_2_May24.txt"
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "On Wednesday, the day after a deadly shooting at an elementary school in Uvalde, Texas, prices for major gun-related stocks rose after a subdued start.",
+    "source_file": "NYT_13_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''The gun industry has perverse incentives,'' said Dru Stevenson, a professor at South Texas College of Law in Houston, ''because sales and sales stocks go up when there are events like a deadly shooting at an elementary school in Uvalde, Texas,.''",
+    "source_file": "NYT_13_May26.txt"
+  }
+]

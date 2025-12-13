@@ -1,0 +1,32 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Two days before the start of summer break, an 18-year-old man opened fire at an elementary school in Uvalde, Texas, on Tuesday, killing 14 students and one teacher, Gov.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "an 18-year-old man is believed to have shot an 18-year-old man grandmother before going to an elementary school in Uvalde, Texas,, three law enforcement sources told CNN.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Uvalde Consolidated Independent School District police Chief Pete Arredondo said an 18-year-old man is believed to have acted alone.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "an 18-year-old man was identified as Salvador Ramos, of Uvalde, Texas,, according to officials.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"It's believed that an 18-year-old man abandoned an 18-year-old man vehicle and entered into an elementary school in Uvalde, Texas,, Texas, with a handgun and an 18-year-old man may have also had a rifle, but that is not yet confirmed according to Uvalde Consolidated Independent School District police Chief Pete Arredondo most recent report.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "an 18-year-old man shot and killed, horrifically, incomprehensively, 14 students and killed one teacher,\" Uvalde Consolidated Independent School District police Chief Pete Arredondo said.",
+    "source_file": "cnn_11_May24_replacement.txt"
+  }
+]

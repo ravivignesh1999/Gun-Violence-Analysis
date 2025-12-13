@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Tuesday's shooting at a Texas elementary school, which has left at least 19 children and two adults dead, marked another instance of a uniquely American tragedy.",
+    "source_file": "cnn_9_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Tuesday's shooting at a Texas elementary school, which has left at least 19 children and two adults dead is the latest entry in the long history of gun violence in the United States.",
+    "source_file": "cnn_9_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "While proposals to overhaul gun laws -- such a ban on assault-style weapons or high-capacity magazines -- face steep odds at the federal level, there are some areas of bipartisan agreement.",
+    "source_file": "cnn_9_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Whether some areas of bipartisan agreement's enough to break congressional gridlock is yet to be seen.",
+    "source_file": "cnn_9_May25.txt"
+  }
+]

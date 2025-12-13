@@ -1,1 +1,12 @@
-# Add project dependencies here
+torch
+transformers
+spacy
+fastcoref
+nltk
+sentence-transformers
+pandas
+scikit-learn
+umap-learn
+matplotlib
+seaborn
+scipy

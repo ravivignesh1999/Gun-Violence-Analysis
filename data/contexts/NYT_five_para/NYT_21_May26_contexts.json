@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Xavier Lopez, 10, made the honor roll on the day Xavier Lopez, 10, was killed.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Xavier Lopez, 10, was eager to share the news with Xavier Lopez, 10, three brothers, but Xavier Lopez, 10, grandparents said Xavier Lopez, 10, decided to stay at Robb Elementary School following an end-of-year ceremony to watch a movie and eat popcorn with another family Xavier Lopez, 10, cherished: Xavier Lopez, 10, fourth-grade classmates.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Xavier Lopez, 10, classroom, where a nightmare erupted when a gunman burst in and killed 19 children and two teachers, reflected the close-knit character of Uvalde, a Mexican American ranching town in southern Texas where lives are braided together by generations of friendships and marriage.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Xavier Lopez, 10, classroom, where a nightmare erupted when a gunman burst in and killed 19 children and two teachers, reflected the close-knit character of Uvalde, a Mexican American ranching town in southern Texas where lives are braided together by generations of friendships and marriage.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "There was Xavier Lopez, 10, and Xavier Lopez, 10, elementary-school sweetheart, who was also killed in killed.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "There were cousins Jackie Cazares, who had her First Communion two weeks ago, and Annabelle Rodriguez, an honor-roll student.",
+    "source_file": "NYT_21_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "On Wednesday, their deaths united Uvalde, a Mexican American ranching town in southern Texas where lives are braided together by generations of friendships and marriage in anguish as families began to grapple with the toll of killed.",
+    "source_file": "NYT_21_May26.txt"
+  }
+]

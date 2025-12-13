@@ -1,0 +1,27 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Many email carriers still do.",
+    "source_file": "WSJ_18_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Bloomberg misquoted Joe Biden in a headline, saying the president demanded the \"US 'Stand Up' to Gun Makers after Texas Attack.\"",
+    "source_file": "WSJ_18_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Of the 20 million guns sold in the U.S. a year, half are clip-fed semiautomatics of the sort handy for slaughter by somebody wanting to make a demented statement.",
+    "source_file": "WSJ_18_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Getting clip-fed semiautomatics of the sort handy for slaughter by somebody wanting to make a demented statement out of the public's hands would be an even taller order.",
+    "source_file": "WSJ_18_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "In Texas, you can't buy a gun without presenting a driver's license or other government-issued ID, filling out a federal form, undergoing an instant background check, all of which create information in a database.",
+    "source_file": "WSJ_18_May28.txt"
+  }
+]

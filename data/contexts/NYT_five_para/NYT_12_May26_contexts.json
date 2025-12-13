@@ -1,0 +1,17 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Each time -- after gun massacres at concerts, grocery stores, a Bible study and, most wrenchingly, elementary schools -- Democrats in Congress have failed amid Republican opposition.",
+    "source_file": "NYT_12_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''We have these truly horrific moments, and then it seems like very little happens because of Republicans in Congress doing the gun lobby's bidding,'' said Robin Lloyd, the managing director of the Giffords Law Center to Prevent Gun Violence.",
+    "source_file": "NYT_12_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''the Giffords Law Center to Prevent Gun Violence have had the biggest challenges in getting something done at the federal level,'' Robin Lloyd, the managing director of the Giffords Law Center to Prevent Gun Violence added, noting that there has been more action in the states, with more than 450 pieces of legislation signed into law since the 2012 massacre at Sandy Hook Elementary School in Newtown, Conn.",
+    "source_file": "NYT_12_May26.txt"
+  }
+]

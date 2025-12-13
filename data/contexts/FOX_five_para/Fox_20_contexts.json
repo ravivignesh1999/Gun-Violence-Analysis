@@ -1,0 +1,47 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Former FBI assistant director Chris Swecker claimed the alleged shooter of Robb Elementary School in Uvalde, Texas, was\"flashing red\" ahead of the alleged shooter of Robb Elementary School in Uvalde, Texas \"unspeakable, cowardly act\" Tuesday on \"The Ingraham Angle.\"",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Former FBI assistant director Chris Swecker claimed the alleged shooter of Robb Elementary School in Uvalde, Texas, was\"flashing red\" ahead of the alleged shooter of Robb Elementary School in Uvalde, Texas \"unspeakable, cowardly act\" Tuesday on \"The Ingraham Angle.\"",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Former FBI assistant director Chris Swecker: Like every mass shooter, especially the young ones, the alleged shooter of Robb Elementary School in Uvalde, Texas was flashing red, it appears, which is nosurprise\u2026 They seem to always communicate threats.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Former FBI assistant director Chris Swecker: Like every mass shooter, especially the young ones, the alleged shooter of Robb Elementary School in Uvalde, Texas was flashing red, it appears, which is nosurprise\u2026 They seem to always communicate threats.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The peoplearound They can't help but notice articulate.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "We don't know whether anybody reported flashing and whether any law enforcement officer everhad any contact with the alleged shooter of Robb Elementary School in Uvalde, Texas over flashing.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "We don't know whether anybody reported flashing and whether any law enforcement officer everhad any contact with the alleged shooter of Robb Elementary School in Uvalde, Texas over flashing.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "And in this case, there ought tobe one access point, especially for an elementary school, which is fairly small.",
+    "source_file": "Fox_20.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "HARRIS CALLS FOR ACTION AFTER TEXAS ELEMENTARY SCHOOL SHOOTING\n\nAnd a threat assessment team inside Robb Elementary School in Uvalde, Texas, if someone is flashing red or somebody is exhibiting behaviors, there needs to bea team that gets together and assesses what's going on and goes to get law enforcement involved.",
+    "source_file": "Fox_20.txt"
+  }
+]

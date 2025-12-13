@@ -1,0 +1,27 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "A mass shooting at a Texas elementary school Tuesday left at least 19 children and two teachers dead after anarmed 18-year-old entered the campus, barricaded anarmed 18-year-old in a classroom and opened fire.",
+    "source_file": "Fox_22.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A state trooper walks past the a Texas elementary school sign in Uvalde, Texas, Tuesday, May 24, 2022, following A mass shooting at a Texas elementary school Tuesdayementary school.",
+    "source_file": "Fox_22.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A mass shooting at a Texas elementary school Tuesdaying at a Texas elementary school Tuesday, takes place at a Texas elementary school.",
+    "source_file": "Fox_22.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "a Texas elementary school says a Texas elementary school has locked down because of \"gunshots in the area.\"",
+    "source_file": "Fox_22.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Local police received a call about \"a crashed vehicle and anarmed 18-year-old making anarmed 18-year-old way into a Texas elementary school,\" DPS Lt.\nChris Olivarez told \"Fox & Friends\" on Wednesday.",
+    "source_file": "Fox_22.txt"
+  }
+]

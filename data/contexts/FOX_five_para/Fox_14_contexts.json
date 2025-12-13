@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Former FBI investigator Bill Daly joined \"The Five\" to discuss Tuesday's school shooting at Robb Elementary School and actionsthe country can take to better secure America's schools.",
+    "source_file": "Fox_14.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "BILL DALY: You know, do we need to do more in the way of fortification of we schools, even in the more smaller, you know,\nprimary schools, as opposed to what we to focus only on the high schools or even colleges where they feel as though students maycarry weapons and come in and not that outsiders burst into a school.",
+    "source_file": "Fox_14.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "People weren't in school.",
+    "source_file": "Fox_14.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "From physical security,\npresence of police or security officers, and then training of students and teachers, no matter how young there may be, that may besomething that saves students and teachers life.",
+    "source_file": "Fox_14.txt"
+  }
+]

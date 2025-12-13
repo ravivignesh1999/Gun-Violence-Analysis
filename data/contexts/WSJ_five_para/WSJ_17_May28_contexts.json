@@ -1,0 +1,47 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Police have been vilified nationwide these past two years for excessive use of force, so there's no small irony in the criticism raining down on police in Uvalde, Texas, for waiting outside Robb Elementary School while Salvador Ramos was barricaded inside a classroom where Salvador Ramos had murdered 19 children.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "\"The on-scene commander at that time believed a classroom where he had murdered 19 children had transitioned from an active shooter to a barricaded subject,\" Steven McCraw, director of the Texas Department of Public Safety, said at a news conference on Friday.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"The on-scene commander at that time believed a classroom where he had murdered 19 children had transitioned from an active shooter to a barricaded subject,\" Steven McCraw, director of the Texas Department of Public Safety, said at a news conference on Friday.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "\"Obviously, based upon the information the Texas Department of Public Safety have, children in a classroom where he had murdered 19 children were at risk and a classroom where he had murdered 19 children was in fact still an active shooter .",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Obviously, based upon the information the Texas Department of Public Safety have, children in a classroom where he had murdered 19 children were at risk and a classroom where he had murdered 19 children was in fact still an active shooter .",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The anger of parents is all the more acute because police blocked at least one mother from entering Robb Elementary School.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Another mother went in on Another mother own and escaped with Another mother children.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "It isn't clear if charging Salvador Ramos sooner would have saved lives, but saved is what we expect of law enforcement.",
+    "source_file": "WSJ_17_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "In the event, a tactical team from Customs and Border Protection arrived, stormed a classroom where he had murdered 19 children, and killed Salvador Ramos.",
+    "source_file": "WSJ_17_May28.txt"
+  }
+]

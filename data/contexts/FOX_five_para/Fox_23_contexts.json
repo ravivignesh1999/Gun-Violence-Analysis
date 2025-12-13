@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "After at least 19 students at Robb Elementary School in Uvalde, Texas, were killed Tuesday morning, a family member of one of thechildren killed is encouraging parents across the country to hold parents across the country own children close, as parents across the country never know when it will be the lasttime.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"For everybody else that has kids out here, cherish these moments just like everybody else that has kids out here parents cherished everybody else that has kids out here every day,\" a family member of one of thechildren killedkilled told Fox News.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "\"a family member of one of thechildren killed is the uncle of fourth-grader Xavier Lopez, 10, who was killed when a gunman broke into Robb Elementary School in Uvalde, Texas, and fatally shot thechildren killed.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"a family member of one of thechildren killed is the uncle of fourth-grader Xavier Lopez, 10, who was killed when a gunman broke into Robb Elementary School in Uvalde, Texas, and fatally shot thechildren killed.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Fourth-grader Xavier Lopez, 10, was killed when a gunman broke into Robb Elementary School in Uvalde, Texas, on May 24, 2022.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Fourth-grader Xavier Lopez, 10, was killed when a gunman broke into Robb Elementary School in Uvalde, Texas, on May 24, 2022.",
+    "source_file": "Fox_23.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"a family member of one of thechildren killed am still trying to process everything that is going on,\" a family member of one of thechildren killed said during an interview with Fox News Digital.",
+    "source_file": "Fox_23.txt"
+  }
+]

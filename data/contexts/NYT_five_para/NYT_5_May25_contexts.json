@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "The massacre in which 14 children and a teacher were killed at an elementary school in Uvalde, Texas, on May 24 was the deadliest mass shooting in the United States so far this year.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The massacre in which 14 children and a teacher were killed at an elementary school in Uvalde, Texas, on May 24 happened just 10 days after 10 people were shot and killed in a supermarket in Buffalo.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The Gun Violence Archive, a nonprofit organization, counted at least 215 such shootings, defined as one in which four or more people were killed or injured, through mid-May.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Of at least 215 such shootings, defined as one in which four or more people were killed or injured, through mid-May, 10 involved four or more fatalities.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "A gunman walked into an elementary school in Uvalde, Texas, and killed 14 children and a teacher, Gov.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A gunman walked into an elementary school in Uvalde, Texas, and killed 14 children and a teacher, Gov.",
+    "source_file": "NYT_5_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott of Texas said at a news conference shortly after The massacre in which 14 children and a teacher were killed at an elementary school in Uvalde, Texas, on May 24.",
+    "source_file": "NYT_5_May25.txt"
+  }
+]

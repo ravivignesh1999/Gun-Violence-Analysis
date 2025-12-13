@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Vice President Kamala Harris called on leaders to take action following the deadly mass shooting at an elementary school inUvalde, Texas, Tuesday.",
+    "source_file": "FOX_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Every time a tragedy like the deadly mass shooting at an elementary school inUvalde, Texas, Tuesday happens, our hearts break and our broken hearts are nothing compared to the broken hearts of thosefamilies,\" Vice President Kamala Harris said.",
+    "source_file": "FOX_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Law enforcement personnel stand outside Robb Elementary School following the deadly mass shooting at an elementary school inUvalde, Texas, Tuesday, Tuesday, May 24, 2022, in inUvalde, Texas.",
+    "source_file": "FOX_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "As a nation, we have to have the courage to take action and understand the nexus between what makes forreasonable and sensible public policy to ensure something like the deadly mass shooting at an elementary school inUvalde, Texas, Tuesday never happens again,\" Vice President Kamala Harris said.",
+    "source_file": "FOX_4_May24.txt"
+  }
+]

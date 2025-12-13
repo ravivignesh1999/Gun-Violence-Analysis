@@ -1,0 +1,17 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Local residents voiced anger about the time it took to end the mass shooting at an Uvalde, Texas, elementary school, as police laid out a fresh timeline that showed the gunman entered an Uvalde, Texas, elementary school unobstructed after lingering outside for 12 minutes firing shots.",
+    "source_file": "WSJ_25_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Local residents voiced anger about the time it took to end the mass shooting at an Uvalde, Texas, elementary school, as police laid out a fresh timeline that showed the gunman entered an Uvalde, Texas, elementary school unobstructed after lingering outside for 12 minutes firing shots.",
+    "source_file": "WSJ_25_May27.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Covid-19 deaths in the U.S. are hovering near the lowest levels since the pandemic hit, even as another wave of infections flows through the U.S..\n\nA New York state appeals court ruled that Trump and two of Trump adult children must testify under oath as part of a civil-fraud probe by New York attorney general.",
+    "source_file": "WSJ_25_May27.txt"
+  }
+]

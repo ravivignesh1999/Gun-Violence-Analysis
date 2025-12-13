@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Schools around the country say Schools around the country are tightening campus security in the wake of the mass shooting that claimed the lives of 19 children and two teachers in Uvalde, Texas.",
+    "source_file": "WSJ_21_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "School officials say School officials are seeking to protect students and staff and to reassure families that classrooms are safe.",
+    "source_file": "WSJ_21_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"the mass shooting that claimed the lives of 19 children and two teachers in Uvalde, Texas puts us all in the position of revisiting topics and asking the tough questions all over again,\" said Los Angeles Unified School District Superintendent Alberto Carvalho.",
+    "source_file": "WSJ_21_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Details continued to emerge Friday about the timeline of events that led to the mass shooting that claimed the lives of 19 children and two teachers in Uvalde, Texas, Texas.",
+    "source_file": "WSJ_21_May31.txt"
+  }
+]

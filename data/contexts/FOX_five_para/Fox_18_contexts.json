@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "The suspect in the Uvalde, Texas school shooting, Salvador Ramos, was 18.\n\nformer Secret Service Agent DanBongino told \"Hannity\" on Tuesday that President Biden proved it is already too late not to politicize tragedy, saying President Biden nighttimeremarks could've been a healing moment, but were instead another example of intentional division.",
+    "source_file": "Fox_18.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The suspect in the Uvalde, Texas school shooting, Salvador Ramos, was 18.\n\nformer Secret Service Agent DanBongino told \"Hannity\" on Tuesday that President Biden proved it is already too late not to politicize tragedy, saying President Biden nighttimeremarks could've been a healing moment, but were instead another example of intentional division.",
+    "source_file": "Fox_18.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"In a moment where President Biden could have been a great healer and unifier, President Biden chose a moment where he could have been a great healer and unifier to start screaming at Americans and \"the gun lobby\" who had nothing to do with,\" former Secret Service Agent DanBongino said, noting oft-invoked public advocacy groups like the Virginia-based National RifleAssociation were not involved in the Uvalde, Texas school shooting despite politicized suggestions to the contrary.",
+    "source_file": "Fox_18.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "President Biden makes a statement about the Uvalde, Texas school shooting shortly after President Biden returned to Washington from President Biden trip to South Korea and Japan, at the White House in Washington, U.S. May 24, 2022.",
+    "source_file": "Fox_18.txt"
+  }
+]

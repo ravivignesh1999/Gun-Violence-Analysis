@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Police who responded to the mass shooting at an Uvalde, Texas, elementary school waited around an hour to enter the classroom where the gunman had locked the gunman because a commander on scene incorrectly thought no lives were at risk, the director of the Texas Department of Public Safety said.",
+    "source_file": "WSJ_15_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Police who responded to the mass shooting at an Uvalde, Texas, elementary school waited around an hour to enter the classroom where the gunman had locked the gunman because a commander on scene incorrectly thought no lives were at risk, the director of the Texas Department of Public Safety said.",
+    "source_file": "WSJ_15_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Jurors began deliberating whether lawyer Michael Sussmann lied to the FBI in September 2016 about lawyer Michael Sussmann motives for bringing the FBI research allegedly linking Trump to Moscow.",
+    "source_file": "WSJ_15_May28.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Demand for gasoline in the U.S. in mid-May fell to one of Demand for gasoline in the U.S. lowest levels for this time of year in nearly a decade.",
+    "source_file": "WSJ_15_May28.txt"
+  }
+]

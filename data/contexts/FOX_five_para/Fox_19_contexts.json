@@ -1,0 +1,27 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Fox News host Laura Ingraham criticized politicians exploiting the mass shooting at Robb Elementary School in Uvalde, Texas, forpolitical gain on Tuesday's \"The Ingraham Angle.\"",
+    "source_file": "Fox_19.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "President Biden appeared on camera tonight for less than eight minutes,\nnot because President Biden believed that President Biden words would comfort the families or the friends of the victims.",
+    "source_file": "Fox_19.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "President Biden spoke tonight because politics is selfish, because in today's twisted world, it's consideredperfectly appropriate to exploit the mass shooting at Robb Elementary School in Uvalde, Texas,to try to turn around your own sagging poll numbers.",
+    "source_file": "Fox_19.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The White House has tried this attempt at political resuscitation on Biden'spart many times before, and this attempt at political resuscitation on Biden'spart's failed.",
+    "source_file": "Fox_19.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "If you want to change thelaw, if you want to change the Constitution, go ahead and get the votes and change the law or amend the Constitution.",
+    "source_file": "Fox_19.txt"
+  }
+]

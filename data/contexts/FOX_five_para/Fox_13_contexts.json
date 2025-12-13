@@ -1,0 +1,32 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Salvador Ramos, the alleged gunman accused of shooting his grandmother and then targeting dozens of victims \u2013 ultimately killing19 children and two adults \u2013 at a Texas elementary school was known to be a loner who had quit his job just weeks beforeunleashing his attack, Fox News has learned.",
+    "source_file": "Fox_13.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Salvador Ramos, the alleged gunman accused of shooting his grandmother and then targeting dozens of victims \u2013 ultimately killing19 children and two adults \u2013 at a Texas elementary school was known to be a loner who had quit his job just weeks beforeunleashing his attack, Fox News has learned.",
+    "source_file": "Fox_13.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "his Texas school shooter\n\nSalvador Ramos suspected vehicle crash before Uvalde, Texas, Texas elementary school shooting\n\nA police vehicle is seen parked near of a truck believed to belong to hisce with his grandmother at his grandparents\u2019 Uvalde, Texas, home, when his shotthe woman in the face and seriously injured his grandmother before fleeing, according to authorities.",
+    "source_file": "Fox_13.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "his Texas school shooter\n\nSalvador Ramos suspected vehicle crash before Uvalde, Texas, Texas elementary school shooting\n\nA police vehicle is seen parked near of a truck believed to belong to hisce with his grandmother at his grandparents\u2019 Uvalde, Texas, home, when his shotthe woman in the face and seriously injured his grandmother before fleeing, according to authorities.",
+    "source_file": "Fox_13.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Texas SCHOOL SHOOTING: LIVE UPDATES\n\nhis then crashed his vehicle near a Texas elementary school, Texas,, authorities said.",
+    "source_file": "Fox_13.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Local police received a call about \"a crashedvehicle and his making his way into a Texas elementary school,\" DPS Lt. Chris Olivarez told \"Fox & Friends\" onWednesday.",
+    "source_file": "Fox_13.txt"
+  }
+]

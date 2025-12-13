@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Many Republicans rejected any push for new gun laws, calling new gun laws ineffectual, and said Democrats were trying to score political points.",
+    "source_file": "WSJ_5_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "People are the problem.\"",
+    "source_file": "WSJ_5_May26.txt"
+  }
+]

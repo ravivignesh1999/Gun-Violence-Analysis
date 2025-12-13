@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "\"As The National Rifle Association's gather in Houston, The National Rifle Association's will reflect on these events, pray for the victims, recognize The National Rifle Association's patriotic members and pledge to redouble The National Rifle Association's commitment to making our schools secure,\" The National Rifle Association's said Wednesday.",
+    "source_file": "WSJ_7_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott, Former President Donald Trump and Sen. Ted Cruz (R., Texas) didn't respond to requests to comment.",
+    "source_file": "WSJ_7_May26.txt"
+  }
+]

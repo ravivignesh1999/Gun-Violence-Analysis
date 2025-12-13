@@ -1,0 +1,57 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Eighteen children and one adult were killed in Tuesday's mass shooting in Uvalde, Texas, according to Sgt.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Erick Estrada of the Texas Department of Public Safety.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Erick Estrada of the Texas Department of Public Safety did not provide any other information on Eighteen children and one adult.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Greg Abbott said earlier Tuesday \"it is believed\" that the shooter, 18-year-old Salvador Ramos, was killed by law enforcement.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott said earlier Tuesday \"it is believed\" that the shooter, 18-year-old Salvador Ramos, was killed by law enforcement.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Erick Estrada of the Texas Department of Public Safety confirmed the shooter, 18-year-old Salvador Ramos, was killed.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Erick Estrada of the Texas Department of Public Safety confirmed the shooter, 18-year-old Salvador Ramos, was killed.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "the shooter, 18-year-old Salvador Ramos, is believed to have shot the shooter, 18-year-old Salvador Ramos, grandmother before going to the school, three law enforcement sources told CNN.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the shooter, 18-year-old Salvador Ramos, is believed to have shot the shooter, 18-year-old Salvador Ramos, grandmother before going to the school, three law enforcement sources told CNN.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Two days before the start of summer break, the shooter, 18-year-old Salvador Ramos, Tuesday's mass shooting in Uvalde, Texas fire at an elementary school in Uvalde, Texas on Tuesday's, killing Eighteen childrenildren and one adult, Gov.",
+    "source_file": "cnn_4_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Two days before the start of summer break, the shooter, 18-year-old Salvador Ramos, Tuesday's mass shooting in Uvalde, Texas fire at an elementary school in Uvalde, Texas on Tuesday's, killing Eighteen childrenildren and one adult, Gov.",
+    "source_file": "cnn_4_May24.txt"
+  }
+]

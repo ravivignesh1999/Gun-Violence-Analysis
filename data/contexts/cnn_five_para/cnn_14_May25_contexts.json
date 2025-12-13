@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Nineteen children and two teachers were close to celebrating the end of the school year at Robb Elementary School when a gunman came in and opened fire, stealing Nineteen children and two teachers lives and devastating a nation.",
+    "source_file": "cnn_14_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Nineteen children and two teachers were close to celebrating the end of the school year at Robb Elementary School when a gunman came in and opened fire, stealing Nineteen children and two teachers lives and devastating a nation.",
+    "source_file": "cnn_14_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "LIVE UPDATES: Tuesday's attack in Uvalde, Texas\n\nRelatives embarked on the grim task of providing DNA swabs to help investigators determine whether Relatives family member was among Nineteen children and two teachers.",
+    "source_file": "cnn_14_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Here's what relatives want everyone to remember about Nineteen children and two teacherslost:",
+    "source_file": "cnn_14_May25.txt"
+  }
+]

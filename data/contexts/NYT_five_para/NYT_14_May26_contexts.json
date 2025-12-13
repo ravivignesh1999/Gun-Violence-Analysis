@@ -1,0 +1,52 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "The motive for Tuesday's attack on elementary school children in Uvalde, Texas, is still unknown.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "But the motive for Tuesday's attack on elementary school children in Uvalde, Texas, appears clear from the online screed left by the shooting suspect.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "But the motive for Tuesday's attack on elementary school children in Uvalde, Texas, appears clear from the online screed left by the shooting suspect.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Influenced by the so-called great replacement theory, the shooting suspect sought to kill as many Black people as the shooting suspect could.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Influenced by the so-called great replacement theory, the shooting suspect sought to kill as many Black people as the shooting suspect could.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "This is terrorism by definition: the use of violence to intimidate or coerce a civilian population or influence government policy.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Permissive gun laws and easy access to firearms make the country a prime target for firearms-based terrorist attacks like Tuesday's attack on elementary school children in Uvalde, Texas,.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Permissive gun laws and easy access to firearms subject the population to the constant threat of mass shootings like Tuesday's attack on elementary school children in Uvalde, Texas,ly shot.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Whether Tuesday's attack on elementary school children in Uvalde, Texas, ultimately meets the statutory definition of terrorism or not, Tuesday's attack on elementary school children in Uvalde, Texas, certainly has terrified people nationwide, raising fears yet again that children are at risk, even in children schools, from a violence abetted by the ready availability of semiautomatic weapons.",
+    "source_file": "NYT_14_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Along with dozens of other former national security and law enforcement officials, I delivered this message last year in a brief filed with the Supreme Court in the latest gun case to come before the justices, New York State Rifle & Pistol Association v. Bruen.",
+    "source_file": "NYT_14_May26.txt"
+  }
+]

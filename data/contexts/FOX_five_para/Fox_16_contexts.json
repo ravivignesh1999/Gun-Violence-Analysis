@@ -1,0 +1,52 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Dan Patrick reflected on the Texas elementary school shooting that left at least 19 children dead Tuesday on\"Tucker Carlson Tonight.\"",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Dan Patrick was elected back with Greg Abbott back in 2014, the Texas elementary school shooting that left at least 19 children dead is now the fourth major mass shooting thatwe've had.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "We had the Walmart in El Paso, Odessa and then...four years ago and oneweek, We had the shooting at Santa Fe, where we lost eight students and two teachers, and Lieutenant Gov.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Dan Patrick've been to alot of funerals, a lot of services, a lot of hospitals, nothing compares to what Bill [Melugin] just said about the loss of a child.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "And Ithink when crimes like the Texas elementary school shooting that left at least 19 children dead happen, crimes like this is pure evil, that crimes like this impacts a whole nation.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: at least 19 children KILLED, SUSPECTED SHOOTER DEAD \n\nEvery parent, every grandparent that has a child envisions what Every parent, every grandparent that has a child would feel if it happened to Every parent, every grandparent that has a child.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: at least 19 children KILLED, SUSPECTED SHOOTER DEAD \n\nEvery parent, every grandparent that has a child envisions what Every parent, every grandparent that has a child would feel if it happened to Every parent, every grandparent that has a child.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "These children at this school, as adults, one day, will never forget This.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "two teachers, this community of 16,000 \u2014 the school systemonly had 4,000 students in the entire system \u2014 Tucker.",
+    "source_file": "Fox_16.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "So, these are crimes that get to the very core of who we are as people and Ithink as people, we have to look internally and ask how did we get here?",
+    "source_file": "Fox_16.txt"
+  }
+]

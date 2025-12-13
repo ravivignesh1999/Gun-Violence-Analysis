@@ -1,0 +1,17 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Matthew McConaughey said Tuesday that \"action must be taken\" after a shooting at an elementary school in Matthew McConaughey hometown ofUvalde, Texas, left at least 19 children and two teachers dead.",
+    "source_file": "Fox_24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Once again we have tragically proven that we are failing to be responsible for the rights we freedoms grant we,\" Matthew McConaughey wrote in a statement on Matthew McConaughey social media pages.",
+    "source_file": "Fox_24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Matthew McConaughey, pictured in 2019, is from his hometown ofUvalde, Texas,ed the lives of at least 19 children and two teachers.",
+    "source_file": "Fox_24.txt"
+  }
+]

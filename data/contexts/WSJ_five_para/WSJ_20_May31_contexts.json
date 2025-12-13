@@ -1,0 +1,12 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "A holiday weekend clouded by public grief over 31 people killed in recent attacks by teenage gunmen ended on Monday with focus on a perennial question: Can bitterly divided lawmakers reach any kind of accord aimed at preventing mass shootings?",
+    "source_file": "WSJ_20_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "\"Every single time, after one of recent attacks by teenage gunmen, there's talks in Washington and talks in Washington never succeed,\" Sen. Chris Murphy (D., Conn.), a top negotiator, said on ABC.",
+    "source_file": "WSJ_20_May31.txt"
+  }
+]

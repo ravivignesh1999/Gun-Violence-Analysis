@@ -1,0 +1,42 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Criminal justice expert Darrin Porcher assessed how politicians and law enforcement can better reinforce soft targets to preventmass shootings in the wake of the tragedy at Robb Elementary School in Uvalde, Texas, Tuesday on \"Jesse Watters Primetime.\"",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "As modern-\nday law enforcement, modern-\nday law enforcement\u2019re really great on the response, however, the problem that modern-\nday law enforcement have is fortification and omnipresence onsoft targets such as Robb Elementary School in Uvalde, Texas\u2026 The school resource officers on many occasions are not equipped with firearms for theseelementary schools.",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The dynamic of these mass shootings is becoming more and more prevalent in oursociety, however, we have we elected officials that come on television, our elected officials that come on television, they jump up and down jump up and down, but there is no execution strategybecause we have a flawed purpose in how we protect theseelementary schools.",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: 18 STUDENTS, ONE ADULT KILLED, SUSPECTED SHOOTER DEAD\n\nIt goes back to why did we not have a police officer, meaning an armed resource officer, at the front of Robb Elementary School in Uvalde, Texas?",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "UVALDE, Texas SCHOOL SHOOTING: 18 STUDENTS, ONE ADULT KILLED, SUSPECTED SHOOTER DEAD\n\nIt goes back to why did we not have a police officer, meaning an armed resource officer, at the front of Robb Elementary School in Uvalde, Texas?",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "When we look ata lot of these mass shootings that have happened in many places throughout the country, it\u2019s the same thing.",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "I\u2019m notsaying that we need to arm theseelementary schools with Sherman tanks, but, at the same token, we need to understand the narrative of ourschool system is not being protected the way ourschool system should be.",
+    "source_file": "FOX_10_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Unfortunately, this is an example of how the narrative of ourschool system manifests when we areunprepared.",
+    "source_file": "FOX_10_May24.txt"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "And now 19 elementary school students killed in Uvalde, Texas.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The repetition of horror numbs the mind: Only 11 days ago there was Buffalo, with a man driven by racism gunning down 10 people at a supermarket.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The next day another angry man walked into a Presbyterian church in Laguna Woods, California, and killed one person and wounded five others.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "And now, Uvalde, Texas -- a repeat of what was once thought unfathomable: the killing of 19 elementary school students.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "''I guess the killing of at least 19 elementary school children in second, third and fourth grades's something in society we know will happen again, over and over,'' said I.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The misery mounts, and yet nothing changes, leaving Americans with little more to do than keep lists, mental spreadsheets of death that treat events like Uvalde, Texas as just another morbid tally with superlatives like ''second-deadliest shooting in an elementary school.''",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Each event evokes some atrocity from the past, the exact details of each shooting growing more indistinct by the year: The latest death toll of 21 at Robb Elementary School in Texas surpasses the shooting in Parkland, Fla., in 2018, when 17 people were killed.",
+    "source_file": "NYT_20_May26.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The latest death toll of 21 at Robb Elementary School in Texas falls short of the deadliest school shooting -- 26 people killed at Sandy Hook in Newtown, Conn.",
+    "source_file": "NYT_20_May26.txt"
+  }
+]

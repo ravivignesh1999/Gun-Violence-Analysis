@@ -1,0 +1,57 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas, was a local high school student with few if any friends who officials said legally purchased two assault rifles and scores of ammo last week for The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas 18th birthday.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas, was a local high school student with few if any friends who officials said legally purchased two assault rifles and scores of ammo last week for The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas 18th birthday.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Salvador Ramos was identified as the gunman who stormed into an elementary school in Uvalde, Texas on Tuesday with an assault rifle and tactical vest, barricaded The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas in a classroom of children and opened fire.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Salvador Ramos was identified as the gunman who stormed into an elementary school in Uvalde, Texas on Tuesday with an assault rifle and tactical vest, barricaded The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas in a classroom of children and opened fire.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Responding officers eventually forced Responding officers way into a classroom of children and fatally shot The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Responding officers eventually forced Responding officers way into a classroom of children and fatally shot The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "killed came just two days before students were set to be released for the summer and left a community and nation asking yet again: Who would do killed, and why?",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "An examination of The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas personal background reveals The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "An examination of The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas personal background reveals The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas purchased guns and ammo last week\n\nThe suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas actions leading up to killed offer hints at The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas mindset and plan.",
+    "source_file": "cnn_17_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas purchased guns and ammo last week\n\nThe suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas actions leading up to killed offer hints at The suspect who killed 19 kids and two teachers at an elementary school in Uvalde, Texas mindset and plan.",
+    "source_file": "cnn_17_May25.txt"
+  }
+]

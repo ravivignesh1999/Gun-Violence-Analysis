@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Yeezy Gap has postponed the launch of Yeezy Gap Balenciaga collection following the deadly shooting at a Texas elementary school.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Yeezy Gap posted a message on Yeezy Gap website Wednesday morning: \"In light of the deadly shooting at a Texas elementary school, Yeezy Gap are postponed the launch of its Balenciaga collection following the deadly shooting at a Texas elementary school until Friday, May 27.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "An 18-year-old gunman on Tuesday fatally the deadly shooting at a Texas elementary school 19 children and two adults at a Texas elementary school before An 18-year-old gunman was killed by law enforcement officers, officials said.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "An 18-year-old gunman on Tuesday fatally the deadly shooting at a Texas elementary school 19 children and two adults at a Texas elementary school before An 18-year-old gunman was killed by law enforcement officers, officials said.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Tuesdayy shooting at a Texas elementary school is the second-deadliest school shooting since 2012, when 26 children and adults were killed at Sandy Hook Elementary School.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the deadly shooting at a Texas elementary school is at least the 30th shooting at a K-12 school in 2022, according to a CNN tally.",
+    "source_file": "cnn_12_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "LIVE UPDATES: the deadly shooting at a Texas elementary school\n\nProducts from its Balenciaga collection had been set to launch for purchase on Wednesday morning on Yeezygap.com and Balenciaga online partners farfetch.com, mytheresa.com and luisaviaroma.com.",
+    "source_file": "cnn_12_May25.txt"
+  }
+]

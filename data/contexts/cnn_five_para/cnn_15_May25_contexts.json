@@ -1,0 +1,37 @@
+[
+  {
+    "entity": "shooter",
+    "sentence": "Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, is believed to have traveled to New York City after shooting, authorities said Wednesday.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, is believed to have traveled to New York City after shooting, authorities said Wednesday.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Armstrong, 34, accused in shootingf fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, boyfriend -- in what investigators believe may have been a deadly act of romantic jealousy.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "A homicide warrant was issued for Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, on May 17.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "A homicide warrant was issued for Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, on May 17.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Surveillance video shows a vehicle like Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, near the scenecording to an arrest affidavit filed by police in Travis County District Court.",
+    "source_file": "cnn_15_May25.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Surveillance video shows a vehicle like Kaitlin Marie Armstrong, the woman suspected of fatally shooting elite cyclist Anna Moriah \"Mo\" Wilson in Texas, near the scenecording to an arrest affidavit filed by police in Travis County District Court.",
+    "source_file": "cnn_15_May25.txt"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "A crippling fallacy that characterizes our modern media is the idea that every event that rises to the level of news must connote some wider societal or political crisis that can only be remedied by government intervention.",
+    "source_file": "WSJ_22_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Tragedies, natural disasters, acts of unspeakable evil aren't simply to be reported and explained for what Tragedies, natural disasters, acts of unspeakable evil often are: the products of individual will or negligence, irremediable human malignity or some complex set of scientific interactions.",
+    "source_file": "WSJ_22_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "But there's no elementary causal accounting for why some young men's moral compass has been so corrupted that some young men's think it legitimate, or even heroic, to shed the innocent blood of small children.",
+    "source_file": "WSJ_22_May31.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "the story ceases to be a complex act of mental derangement and becomes instead simply a blindingly obvious case.",
+    "source_file": "WSJ_22_May31.txt"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "President Biden is set to address the nation after a horrific shooting in Uvalde, Texas left 14 children and one teacher dead.President Biden will speak at 8:15 PM EST on the tragedy that has devastated Uvalde, Texas.",
+    "source_file": "FOX_3_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Law enforcement personnel stand outside Robb Elementary School following a shooting, Tuesday, May 24, 2022, in Uvalde, Texas.",
+    "source_file": "FOX_3_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Law enforcement personnel walk outside Uvalde High School after shooting a was reported earlier in the day at Robb Elementary School, Tuesday, May 24, 2022, in Uvalde, Texas.",
+    "source_file": "FOX_3_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Texas Governor Greg Abbott said that 14 children and one teacherxas Governor Greg Abbott identified as local resident Salvador Romas, a shooting Robb Elementary School.",
+    "source_file": "FOX_3_May24.txt"
+  }
+]

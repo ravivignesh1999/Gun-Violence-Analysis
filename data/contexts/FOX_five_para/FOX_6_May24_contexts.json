@@ -1,0 +1,32 @@
+[
+  {
+    "entity": "victim",
+    "sentence": "Democrats rushed to capitalize on the mass shooting at Robb Elementary School in Uvalde, Texas, on Tuesday to demand guncontrol measures and attack Republicans.",
+    "source_file": "FOX_6_May24.txt"
+  },
+  {
+    "entity": "shooter",
+    "sentence": "Greg Abbott identified the deceased suspect as Salvador Ramos, 18, who had a handgun and possibly a rifle when heopened fire at Robb Elementary School in Uvalde, Texas,, killing 18 students and one teacher, according to Texas Gov.",
+    "source_file": "FOX_6_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Greg Abbott identified the deceased suspect as Salvador Ramos, 18, who had a handgun and possibly a rifle when heopened fire at Robb Elementary School in Uvalde, Texas,, killing 18 students and one teacher, according to Texas Gov.",
+    "source_file": "FOX_6_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Two police officers were shot andwounded but were expected to survive, Texas Gov.",
+    "source_file": "FOX_6_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Prominent Democrats immediately blamed Republicans for the mass shooting at Robb Elementary School in Uvalde, Texas,, with at least one hurling profanities at multipleRepublicans.",
+    "source_file": "FOX_6_May24.txt"
+  },
+  {
+    "entity": "victim",
+    "sentence": "Republicans haven\u2019t worked for the last 20 mass shootings how about passing laws that will stop the last 20 mass shootings,\" Rep.\nRuben Gallego, D-Ariz., tweeted at Rep. Darrell Issa, R-Calif. \n\nA law enforcement officer speaks with people outside Uvalde High School after shooting a was reported earlier in the day at Robb Elementary School in Uvalde, Texas,, Tuesday, May 24, 2022, in Uvalde, Texas.",
+    "source_file": "FOX_6_May24.txt"
+  }
+]
